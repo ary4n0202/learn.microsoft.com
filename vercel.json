@@ -1,15 +1,15 @@
 {
-  "redirects": [
-    {
-      "source": "/",
-      "destination": "/api/credentials/share/en-us/NitinSingh/565121680ddec4a8",
-      "permanent": false
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/((?!static/|media/|favicon\\.ico|index\\.html).*)",
-      "destination": "/index.html"
-    }
-  ]
+    "redirects":  [
+                      {
+                          "source":  "/",
+                          "destination":  "/api/credentials/share/en-us/AyushmanAryan/561221680ddec4a8",
+                          "permanent":  false
+                      }
+                  ],
+    "rewrites":  [
+                     {
+                         "source":  "/((?!static/|media/|favicon\\.ico|index\\.html).*)",
+                         "destination":  "/index.html"
+                     }
+                 ]
 }
